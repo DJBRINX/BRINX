@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BRINX</title>
+<meta name="description" content="BRINX — DJ. Summit County, Colorado. Bookings, mixes, and more.">
+<style>
+  :root{
+    --bg:#07070f;
+    --panel:#120e20;
+    --line:#2a2140;
+    --text:#f2f6ff;
+    --muted:#9aa8b8;
+    --accent:#5eead4;
+    --accent2:#a855f7;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--bg);color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    min-height:100vh;display:flex;align-items:center;justify-content:center;
+    padding:32px 20px 48px;position:relative;overflow-x:hidden;
+  }
+  body::before{
+    content:"";position:fixed;inset:-30%;pointer-events:none;z-index:0;
+    background:
+      radial-gradient(circle at 18% 8%, rgba(168,85,247,.26), transparent 48%),
+      radial-gradient(circle at 88% 42%, rgba(94,234,212,.16), transparent 50%),
+      radial-gradient(circle at 45% 100%, rgba(124,58,237,.20), transparent 48%);
+  }
+  .wrap{width:100%;max-width:420px;position:relative;z-index:1;text-align:center}
+  .mark{
+    font-family:Impact,'Haettenschweiler','Arial Narrow Bold',sans-serif;
+    font-weight:400;font-size:clamp(56px,17vw,80px);letter-spacing:-.03em;
+    line-height:.9;margin-bottom:14px;
+    background:linear-gradient(100deg,#c084fc 0%,#a855f7 30%,#7dd3fc 62%,#5eead4 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 6px 26px rgba(124,58,237,.40));
+  }
+  .tag{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-bottom:6px}
+  .loc{font-size:13px;color:var(--muted);margin-bottom:34px}
+  .links{display:flex;flex-direction:column;gap:12px}
+  a.card{
+    display:flex;align-items:center;gap:14px;padding:16px 18px;
+    background:var(--panel);border:1px solid var(--line);border-radius:14px;
+    color:var(--text);text-decoration:none;text-align:left;
+    transition:transform .16s ease,border-color .16s ease,background .16s ease;
+  }
+  a.card:hover,a.card:focus-visible{
+    transform:translateY(-2px);border-color:var(--accent);
+    background:#171029;box-shadow:0 8px 30px -12px rgba(94,234,212,.45);outline:none;
+  }
+  .icon{width:22px;height:22px;flex:0 0 22px;color:var(--accent)}
+  .icon svg{width:100%;height:100%;display:block;fill:currentColor}
+  .label{flex:1;min-width:0}
+  .label .name{display:block;font-size:15px;font-weight:600}
+  .label .sub{display:block;font-size:12px;color:var(--muted);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .arrow{color:var(--muted);font-size:16px;transition:color .16s ease,transform .16s ease}
+  a.card:hover .arrow{color:var(--accent);transform:translateX(3px)}
+  .foot{margin-top:34px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#4d6472}
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <h1 class="mark">BRINX</h1>
+    <p class="tag">DJ</p>
+    <p class="loc">Summit County, Colorado</p>
+
+    <nav class="links" aria-label="Links">
+      <a class="card" href="https://on.soundcloud.com/tUOGfIJwG8ZCRXAKwx" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M1.5 13.5v4h2v-4h-2zm3-2v6h2v-6h-2zm3-1.5v7.5h2V10h-2zm3-2.5v10h2V7.5h-2zm3 1v9h2v-9h-2zm3-2.5v11.5h2V6h-2zm3 1.5c-.35 0-.69.05-1 .14V17.5h1c1.66 0 3-1.34 3-3s-1.34-3-3-3z"/></svg></span>
+        <span class="label">
+          <span class="name">SoundCloud</span>
+          <span class="sub">Mixes &amp; sets</span>
+        </span>
+        <span class="arrow" aria-hidden="true">&#8599;</span>
+      </a>
+
+      <a class="card" href="https://instagram.com/brinxybb69_1738" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zm0 1.8c-3.14 0-3.51.01-4.75.07-.9.04-1.39.19-1.71.32-.43.17-.74.37-1.06.69-.32.32-.52.63-.69 1.06-.13.32-.28.81-.32 1.71-.06 1.24-.07 1.61-.07 4.75s.01 3.51.07 4.75c.04.9.19 1.39.32 1.71.17.43.37.74.69 1.06.32.32.63.52 1.06.69.32.13.81.28 1.71.32 1.24.06 1.61.07 4.75.07s3.51-.01 4.75-.07c.9-.04 1.39-.19 1.71-.32.43-.17.74-.37 1.06-.69.32-.32.52-.63.69-1.06.13-.32.28-.81.32-1.71.06-1.24.07-1.61.07-4.75s-.01-3.51-.07-4.75c-.04-.9-.19-1.39-.32-1.71a2.86 2.86 0 0 0-.69-1.06 2.86 2.86 0 0 0-1.06-.69c-.32-.13-.81-.28-1.71-.32-1.24-.06-1.61-.07-4.75-.07zm0 3.07a4.97 4.97 0 1 1 0 9.94 4.97 4.97 0 0 1 0-9.94zm0 1.8a3.17 3.17 0 1 0 0 6.34 3.17 3.17 0 0 0 0-6.34zm6.32-2.02a1.16 1.16 0 1 1-2.32 0 1.16 1.16 0 0 1 2.32 0z"/></svg></span>
+        <span class="label">
+          <span class="name">Instagram</span>
+          <span class="sub">@brinxybb69_1738</span>
+        </span>
+        <span class="arrow" aria-hidden="true">&#8599;</span>
+      </a>
+
+      <a class="card" href="mailto:brireis71@gmail.com?subject=Booking%20inquiry%20%E2%80%94%20BRINX">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13zm2.2-.5 7.8 5.85L19.8 5H4.2zM20 6.8l-7.4 5.55a1 1 0 0 1-1.2 0L4 6.8v11.7c0 .28.22.5.5.5h15a.5.5 0 0 0 .5-.5V6.8z"/></svg></span>
+        <span class="label">
+          <span class="name">Bookings</span>
+          <span class="sub">brireis71@gmail.com</span>
+        </span>
+        <span class="arrow" aria-hidden="true">&#8599;</span>
+      </a>
+    </nav>
+
+    <p class="foot">Summit County &middot; CO</p>
+  </main>
+</body>
+</html>
